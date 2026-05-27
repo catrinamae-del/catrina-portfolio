@@ -1,0 +1,2283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catrina Mae Melchor — Virtual Assistant & Client Success Specialist</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,600&family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0d0d0f;
+  --bg2: #111115;
+  --bg3: #16161c;
+  --surface: rgba(22,22,30,0.97);
+  --border: rgba(255,255,255,0.07);
+  --border-bright: rgba(255,255,255,0.13);
+  --text: #f0eee8;
+  --text-muted: #b8b4ac;
+  --text-dim: #7a7670;
+  --gold: #f4a261;
+  --gold-light: #f7bc8a;
+  --gold-pale: rgba(244,162,97,0.10);
+  --gold-glow: rgba(244,162,97,0.22);
+  --teal: #5eead4;
+  --teal-pale: rgba(94,234,212,0.10);
+  --violet: #c084fc;
+  --pink: #f472b6;
+  --cyan: #38bdf8;
+  --warm-orange: #fb923c;
+  --warm-peach: #fdba74;
+  --white: #FFFFFF;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+body {
+  font-family: 'Syne', sans-serif;
+  background: radial-gradient(ellipse at 20% 10%, rgba(244,162,97,0.10), transparent 30%),
+              radial-gradient(ellipse at 80% 5%, rgba(244,114,182,0.08), transparent 25%),
+              radial-gradient(ellipse at 50% 95%, rgba(94,234,212,0.07), transparent 35%),
+              linear-gradient(160deg, #0d0d0f 0%, #0f0f14 40%, #111118 70%, #0d0d12 100%);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Subtle dot grid background */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 52px 52px;
+  pointer-events: none;
+  z-index: 0;
+  mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.4) 0%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.4) 0%, transparent 80%);
+}
+
+/* ── NOISE OVERLAY ── */
+body::before {
+  content:'';
+  position:fixed;
+  inset:0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events:none;
+  z-index:1000;
+  opacity:0.6;
+}
+
+/* ── MESH GRADIENTS ── */
+.mesh-1 {
+  position: fixed; top: -18vh; right: -12vw;
+  width: 68vw; height: 68vh;
+  background: radial-gradient(ellipse at 55% 45%, rgba(244,162,97,0.12), transparent 42%);
+  pointer-events: none; z-index: 0;
+  animation: meshFloat1 14s ease-in-out infinite alternate;
+}
+.mesh-2 {
+  position: fixed; bottom: -12vh; left: -8vw;
+  width: 58vw; height: 58vh;
+  background: radial-gradient(ellipse at 40% 58%, rgba(94,234,212,0.09), transparent 48%);
+  pointer-events: none; z-index: 0;
+  animation: meshFloat2 16s ease-in-out infinite alternate;
+}
+.mesh-3 {
+  position: fixed; top: 38vh; left: 22vw;
+  width: 46vw; height: 46vh;
+  background: radial-gradient(ellipse at center, rgba(244,114,182,0.08), transparent 48%);
+  pointer-events: none; z-index: 0;
+  animation: meshFloat3 18s ease-in-out infinite alternate;
+}
+.mesh-4 {
+  position: fixed; top: 12vh; left: 8vw;
+  width: 28vw; height: 28vh;
+  background: radial-gradient(ellipse at center, rgba(192,132,252,0.06), transparent 72%);
+  pointer-events: none; z-index: 0;
+}
+.mesh-5 {
+  position: fixed; bottom: 18vh; right: 8vw;
+  width: 34vw; height: 34vh;
+  background: radial-gradient(ellipse at center, rgba(56,189,248,0.07), transparent 72%);
+  pointer-events: none; z-index: 0;
+  animation: meshFloat1 18s ease-in-out infinite alternate-reverse;
+}
+@keyframes meshFloat1 {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(30px, -20px) scale(1.05); }
+}
+@keyframes meshFloat2 {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(-20px, 30px) scale(1.08); }
+}
+@keyframes meshFloat3 {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(20px, 20px) scale(0.95); }
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+  padding: 0 48px;
+  height: 72px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(180deg, rgba(13,13,15,0.97), rgba(13,13,18,0.94));
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.nav-logo {
+  font-family:'Cormorant Garamond', serif;
+  font-size:22px;
+  font-weight:700;
+  letter-spacing:0.6px;
+  color:var(--text);
+}
+.nav-logo span{color:var(--pink);}
+.nav-links{display:flex;gap:32px;list-style:none;align-items:center;}
+.nav-links a {
+  text-decoration:none;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color: #c8c4bc;
+  transition:color 0.2s, transform 0.2s;
+}
+.nav-links a:hover{color:var(--gold); transform:translateY(-1px);}
+.nav-cta {
+  background: linear-gradient(135deg, var(--gold), var(--pink));
+  color:var(--bg) !important;
+  padding:10px 24px;
+  border-radius:999px;
+  font-weight:700 !important;
+  transition:all 0.2s !important;
+}
+.nav-cta:hover{background:linear-gradient(135deg, var(--pink), var(--cyan)); color:var(--bg) !important; transform:translateY(-1px);}
+
+/* ── HERO ── */
+.hero {
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  padding:80px 48px 48px;
+  gap:80px;
+  position:relative;
+  z-index:1;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 10%; left: -5%;
+  width: 50vw; height: 60vh;
+  background: conic-gradient(from 180deg at 50% 50%,
+    rgba(244,162,97,0.14) 0deg,
+    rgba(94,234,212,0.07) 110deg,
+    rgba(244,114,182,0.10) 210deg,
+    rgba(94,234,212,0.05) 315deg,
+    rgba(244,162,97,0.11) 360deg);
+  filter: blur(68px);
+  pointer-events: none;
+  border-radius: 50%;
+  animation: meshFloat1 13s ease-in-out infinite alternate;
+}
+
+.hero-tag {
+  display:inline-flex; align-items:center; gap:10px;
+  border:1px solid rgba(255,111,97,0.26);
+  border-radius:999px;
+  padding:10px 20px;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+  color:var(--gold);
+  background: rgba(255,111,97,0.08);
+  box-shadow: inset 0 0 0 1px rgba(255,111,97,0.08);
+  margin-bottom:32px;
+  animation:fadeUp 0.8s ease both;
+}
+.hero-tag-dot {
+  width:8px; height:8px;
+  background:var(--cyan);
+  border-radius:50%;
+  animation:pulse 2s infinite;
+}
+
+.hero-title {
+  font-family:'Cormorant Garamond', serif;
+  font-size:clamp(52px, 5.5vw, 80px);
+  font-weight:700;
+  line-height:1.05;
+  letter-spacing:-1px;
+  color:var(--text);
+  margin-bottom:12px;
+  animation:fadeUp 0.8s 0.1s ease both;
+}
+.hero-title em {
+  font-style:italic;
+  color:var(--gold);
+  display:block;
+}
+.hero-line {
+  width:60px; height:2px;
+  background:linear-gradient(90deg, var(--gold), transparent);
+  margin-bottom:24px;
+  animation:fadeUp 0.8s 0.15s ease both;
+}
+.hero-sub {
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color: var(--text-muted);
+  margin-bottom:28px;
+  animation:fadeUp 0.8s 0.2s ease both;
+}
+.hero-desc {
+  font-family:'Cormorant Garamond', serif;
+  font-size:19px;
+  font-weight:300;
+  color: var(--text-muted);
+  line-height:1.8;
+  max-width:460px;
+  margin-bottom:44px;
+  animation:fadeUp 0.8s 0.25s ease both;
+}
+.hero-cta {
+  display:flex; gap:16px; align-items:center; flex-wrap:wrap;
+  animation:fadeUp 0.8s 0.3s ease both;
+}
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--warm-orange));
+  color:white;
+  text-decoration:none;
+  padding:14px 34px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  transition:all 0.25s;
+  display:inline-flex; align-items:center; gap:10px;
+  box-shadow: 0 8px 24px rgba(255,111,97,0.2);
+}
+.btn-gold:hover{background:linear-gradient(135deg, var(--warm-orange), var(--warm-peach)); transform:translateY(-2px); box-shadow:0 16px 48px rgba(255,111,97,0.28);}
+.btn-outline {
+  border:1.5px solid rgba(255,111,97,0.2);
+  background: rgba(255,111,97,0.06);
+  color:var(--gold);
+  text-decoration:none;
+  padding:14px 30px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  transition:all 0.25s;
+  display:inline-flex; align-items:center; gap:10px;
+}
+.btn-outline:hover{border-color:var(--gold); color:white; background:linear-gradient(135deg, var(--gold), var(--warm-orange));}
+
+/* Resume download button */
+.btn-resume {
+  border:1px solid rgba(255,140,232,0.35);
+  color:var(--pink);
+  text-decoration:none;
+  padding:13px 28px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  transition:all 0.25s;
+  display:inline-flex; align-items:center; gap:8px;
+  background:rgba(255,140,232,0.12);
+}
+.btn-resume:hover{background:rgba(94,234,212,0.2); border-color:var(--pink); transform:translateY(-2px); box-shadow:0 10px 32px rgba(255,140,232,0.18);}
+.btn-resume svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+
+/* ── HERO RIGHT ── */
+.hero-right {
+  position:relative;
+  animation:fadeUp 0.8s 0.2s ease both;
+}
+.stats-stack{display:flex;flex-direction:column;gap:18px;}
+.stat-hero {
+  background: linear-gradient(135deg, rgba(22,22,30,0.97), rgba(18,18,25,0.96));
+  border:1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius:20px;
+  padding:28px 32px;
+  display:flex; align-items:center; gap:24px;
+  transition:all 0.35s;
+  position:relative; overflow:hidden;
+}
+.stat-hero::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--gold), transparent);
+}
+.stat-hero:hover{border-color:rgba(255,111,97,0.2); transform:translateX(6px); box-shadow:0 16px 40px rgba(255,111,97,0.12);}
+.stat-hero.teal::before{background:linear-gradient(180deg, var(--teal), transparent);}
+.stat-hero.violet::before{background:linear-gradient(180deg, var(--pink), transparent);}
+
+.stat-num-lg {
+  font-family:'Cormorant Garamond', serif;
+  font-size:52px;
+  font-weight:700;
+  color:var(--gold);
+  line-height:1;
+  min-width:120px;
+}
+.stat-hero.teal .stat-num-lg{color:var(--teal);}
+.stat-hero.violet .stat-num-lg{color:var(--violet);}
+.stat-info-label{font-size:13px; font-weight:600; color:var(--text); margin-bottom:4px;}
+.stat-info-sub{font-size:12px; color: var(--text-muted); line-height:1.5;}
+
+/* Companies row */
+.companies-row {
+  display:flex; align-items:center; gap:0;
+  background:linear-gradient(135deg, rgba(22,22,30,0.97), rgba(18,18,25,0.96));
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:12px;
+  padding:20px 28px;
+  flex-wrap:wrap; gap:20px;
+}
+.company-badge {
+  font-family:'DM Sans', sans-serif;
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:1px;
+  color: var(--text-muted);
+  text-transform:uppercase;
+  padding:8px 14px;
+  border:1px solid rgba(244,162,97,0.15);
+  border-radius:6px;
+  transition:all 0.2s;
+  background:rgba(244,162,97,0.05);
+}
+.company-badge:hover{border-color:var(--gold); color:var(--gold); background:rgba(244,162,97,0.12);}
+.companies-label{font-size:10px; letter-spacing:1.5px; text-transform:uppercase; color: var(--text-dim); margin-right:4px; white-space:nowrap;}
+
+/* ── MARQUEE ── */
+.marquee-wrap {
+  overflow:hidden;
+  border-top:1px solid rgba(255,255,255,0.06);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  background:rgba(13,13,18,0.8);
+  padding:14px 0;
+  position:relative; z-index:1;
+}
+.marquee-track {
+  display:flex; gap:0;
+  animation:marquee 30s linear infinite;
+  width:max-content;
+}
+.marquee-item {
+  display:flex; align-items:center; gap:12px;
+  padding:0 32px;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color: var(--text-muted);
+  white-space:nowrap;
+}
+.marquee-dot{color:var(--gold); font-size:8px;}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── SECTION BASE ── */
+section{padding:100px 48px; position:relative; z-index:1; overflow:hidden;}
+section::before {
+  content:'';
+  position:absolute;
+  top:-20%; right:-4%;
+  width:480px; height:480px;
+  background: radial-gradient(circle, rgba(244,114,182,0.07), transparent 55%);
+  filter: blur(40px);
+  pointer-events:none;
+}
+.section-label {
+  font-size:10px; font-weight:700; letter-spacing:3px; text-transform:uppercase;
+  color:var(--pink); margin-bottom:16px;
+  display:flex; align-items:center; gap:12px;
+}
+.section-label::after{content:''; flex:1; max-width:56px; height:1px; background:var(--pink); opacity:0.45;}
+.section-title {
+  font-family:'Cormorant Garamond', serif;
+  font-size:clamp(38px, 4vw, 58px);
+  font-weight:700;
+  line-height:1.05;
+  color:var(--text);
+  margin-bottom:64px;
+  letter-spacing:-0.5px;
+}
+.section-title em{
+  font-style:italic; color:var(--pink);
+  background: linear-gradient(90deg, rgba(255,140,232,0.84), rgba(94,234,212,0.78));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ── SCROLL PROGRESS BAR ── */
+#scroll-progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0%;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  z-index: 9999; transition: width 0.1s linear;
+}
+
+/* ── CUSTOM CURSOR ── */
+.cursor-dot {
+  width: 6px; height: 6px; background: var(--gold);
+  border-radius: 50%; position: fixed; pointer-events: none;
+  z-index: 9998; transform: translate(-50%,-50%);
+  transition: transform 0.1s, background 0.2s;
+}
+.cursor-ring {
+  width: 32px; height: 32px;
+  border: 1px solid rgba(191,168,106,0.5);
+  border-radius: 50%; position: fixed; pointer-events: none;
+  z-index: 9997; transform: translate(-50%,-50%);
+  transition: transform 0.18s ease, width 0.25s, height 0.25s, border-color 0.25s;
+}
+body:has(a:hover) .cursor-ring,
+body:has(button:hover) .cursor-ring {
+  width: 48px; height: 48px;
+  border-color: var(--gold);
+}
+
+/* ── PORTFOLIO ── */
+.portfolio-section {
+  background: radial-gradient(ellipse at top right 30%, rgba(244,162,97,0.07), transparent 32%),
+              radial-gradient(ellipse at bottom left, rgba(94,234,212,0.05), transparent 35%),
+              transparent;
+  padding-top: 100px; 
+  padding-bottom: 120px;
+}
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+  grid-auto-flow: dense;
+}
+.portfolio-card {
+  background: linear-gradient(135deg, rgba(20,20,28,0.98), rgba(16,16,22,0.97));
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  transform: translateY(0) rotate(0deg);
+}
+
+.portfolio-card:nth-child(1) {
+  grid-column: span 1;
+  transform: rotate(-1.5deg);
+}
+.portfolio-card:nth-child(2) {
+  grid-column: span 1;
+  transform: rotate(1deg);
+}
+.portfolio-card:nth-child(3) {
+  grid-column: span 1;
+  transform: rotate(-0.8deg);
+}
+.portfolio-card:nth-child(4) {
+  grid-column: span 1;
+  transform: rotate(1.2deg);
+}
+
+.portfolio-card:hover {
+  transform: translateY(-12px) rotate(0deg) scale(1.02);
+  box-shadow: 0 32px 64px rgba(0,0,0,0.6), 0 0 0 1px rgba(244,162,97,0.15);
+  border-color: rgba(244,162,97,0.18);
+}
+
+.portfolio-card::before {
+  content: '';
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244,162,97,0.12), transparent 60%);
+  pointer-events: none;
+}
+
+.portfolio-card::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(94,234,212,0.08), transparent 70%);
+  pointer-events: none;
+}
+
+/* ── THUMBNAIL SVG AREA ── */
+.pdf-thumb {
+  height: 240px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, rgba(255,157,111,0.08), rgba(94,234,212,0.08));
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.pdf-thumb svg { width: 100%; height: 100%; display: block; }
+
+/* Zoom-in on hover */
+.portfolio-card:hover .pdf-thumb svg {
+  transform: scale(1.03);
+  transition: transform 0.5s ease;
+}
+.pdf-thumb svg { transition: transform 0.5s ease; }
+
+/* View overlay on hover */
+.thumb-overlay {
+  position: absolute; inset: 0;
+  background: rgba(26,22,18,0.0);
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.3s;
+}
+.portfolio-card:hover .thumb-overlay { background: rgba(26,22,18,0.32); }
+.thumb-overlay-label {
+  font-size: 12px; font-weight: 800; letter-spacing: 2px;
+  text-transform: uppercase; color: white;
+  opacity: 0; transform: translateY(8px);
+  transition: opacity 0.3s, transform 0.3s;
+  display: flex; align-items: center; gap: 10px;
+  border: 1.5px solid rgba(255,255,255,0.5);
+  padding: 12px 24px; border-radius: 999px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(8px);
+}
+.portfolio-card:hover .thumb-overlay-label {
+  opacity: 1; transform: translateY(0);
+}
+
+/* Card body */
+.portfolio-meta {
+  padding: 28px 32px 32px;
+  display: flex; flex-direction: column; gap: 14px;
+  flex: 1;
+  background: linear-gradient(180deg, rgba(18,18,26,0.99), rgba(14,14,20,0.98));
+}
+.portfolio-card-tag {
+  font-size: 10px; font-weight: 800; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--gold);
+  opacity: 0.8;
+}
+.portfolio-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 700;
+  color: var(--text); line-height: 1.25;
+  letter-spacing: -0.3px;
+}
+.portfolio-desc {
+  font-size: 14px; color: var(--text-muted);
+  line-height: 1.6; flex: 1;
+  font-weight: 400;
+}
+.portfolio-actions {
+  margin-top: 16px; display: flex; gap: 10px; align-items: center;
+}
+.btn-view {
+  background: transparent;
+  border: 1.5px solid rgba(255,111,97,0.25);
+  color: var(--gold);
+  padding: 10px 20px; border-radius: 12px;
+  font-family: 'Syne', sans-serif;
+  font-size: 10px; font-weight: 800; letter-spacing: 1.5px;
+  text-transform: uppercase; cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-view:hover { border-color: var(--gold); color: white; background: linear-gradient(135deg, var(--gold), var(--warm-orange)); }
+.btn-view.primary {
+  background: linear-gradient(135deg, var(--gold), var(--warm-orange)); 
+  color: white;
+  border-color: transparent;
+}
+.btn-view.primary:hover { background: linear-gradient(135deg, var(--warm-orange), var(--warm-peach)); }
+
+/* ── HOW I WORK SECTION ── */
+.how-section { background: linear-gradient(180deg, rgba(13,13,18,0.6), rgba(14,14,20,0.7)); }
+.how-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 0; border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 18px; overflow: hidden;
+}
+.how-step {
+  padding: 36px 28px;
+  border-right: 1px solid rgba(255,255,255,0.07);
+  position: relative; transition: background 0.3s;
+  background: linear-gradient(135deg, rgba(18,18,26,0.97), rgba(14,14,20,0.96));
+}
+.how-step:last-child { border-right: none; }
+.how-step:hover { background: rgba(22,22,32,0.99); }
+.how-step::after {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  transform: scaleX(0); transform-origin: left; transition: transform 0.4s;
+}
+.how-step:hover::after { transform: scaleX(1); }
+.how-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px; font-weight: 700; color: var(--gold);
+  opacity: 0.15; line-height: 1; margin-bottom: 16px;
+}
+.how-icon { font-size: 28px; margin-bottom: 14px; }
+.how-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px; font-weight: 600; color: var(--text);
+  margin-bottom: 10px;
+}
+.how-desc { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+
+/* Modal PDF viewer */
+.pdf-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.92);
+  display: none; align-items: center; justify-content: center;
+  z-index: 1200; padding: 24px;
+  backdrop-filter: blur(12px);
+}
+.pdf-overlay.active { display: flex; }
+.pdf-modal {
+  width: 90%; max-width: 1100px; height: 85vh;
+  background: linear-gradient(135deg, rgba(18,18,26,0.99), rgba(14,14,20,0.98));
+  border-radius: 20px;
+  overflow: hidden; border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 40px 100px rgba(0,0,0,0.7);
+  display: flex; flex-direction: column;
+  animation: modalIn 0.3s cubic-bezier(.22,.68,0,1.2) both;
+}
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.96) translateY(20px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.pdf-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 20px;
+  background: rgba(244,162,97,0.04);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.pdf-title { font-size: 13px; font-weight: 600; color: var(--text); letter-spacing: 0.3px; }
+.pdf-iframe { flex: 1; border: 0; }
+.pdf-close {
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+  color: var(--text-muted); font-size: 12px; font-weight: 700;
+  letter-spacing: 1px; cursor: pointer; padding: 7px 14px; border-radius: 4px;
+  transition: all 0.2s;
+}
+.pdf-close:hover { background: rgba(255,255,255,0.10); color: var(--text); }
+
+
+/* ── SERVICES ── */
+.services{background:linear-gradient(180deg, rgba(13,13,18,0.6), rgba(14,14,22,0.5));}
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:1px;
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.07);
+  border-radius:12px;
+  overflow:hidden;
+}
+.service-card {
+  background: linear-gradient(135deg, rgba(18,18,26,0.98), rgba(14,14,20,0.97));
+  padding:36px 32px;
+  transition:all 0.3s;
+  position:relative;
+  overflow:hidden;
+}
+.service-card::after {
+  content:'';
+  position:absolute; top:0; left:0; right:0;
+  height:3px;
+  background: linear-gradient(90deg, var(--gold), var(--warm-orange));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s;
+}
+.service-card:hover{background: linear-gradient(135deg, rgba(26,26,36,0.99), rgba(22,22,30,0.98));}
+.service-card:hover::after{transform:scaleX(1);}
+.service-num {
+  font-family:'DM Sans', sans-serif;
+  font-size:10px;
+  color: var(--text-dim);
+  letter-spacing:1px;
+  margin-bottom:20px;
+}
+.service-icon-wrap {
+  width:52px; height:52px;
+  border:1px solid rgba(244,162,97,0.15);
+  border-radius:16px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:22px;
+  margin-bottom:22px;
+  background: rgba(244,162,97,0.10);
+  transition:all 0.3s;
+}
+.service-card:hover .service-icon-wrap{border-color:var(--pink); background:rgba(244,114,182,0.15);}
+.service-name {
+  font-family:'Cormorant Garamond', serif;
+  font-size:21px;
+  font-weight:600;
+  color:var(--text);
+  margin-bottom:12px;
+  line-height:1.3;
+}
+.service-desc{font-size:13px; color: var(--text-muted); line-height:1.8; margin-bottom:20px;}
+.service-tags{display:flex; flex-wrap:wrap; gap:6px;}
+.s-tag {
+  font-family:'DM Sans', sans-serif;
+  font-size:10px; letter-spacing:0.5px;
+  color:var(--gold);
+  border:1px solid rgba(244,162,97,0.18);
+  padding:3px 10px;
+  border-radius:2px;
+  background:var(--gold-pale);
+}
+
+/* ── RESULTS ── */
+.results-wrap{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start;}
+.metrics-col{}
+.metrics-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:32px;}
+.metric-card {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:28px 24px;
+  text-align:center;
+  transition:all 0.3s;
+  position:relative; overflow:hidden;
+}
+.metric-card::before {
+  content:'';
+  position:absolute; bottom:0; left:0; right:0;
+  height:2px;
+  background:var(--gold);
+  transform:scaleX(0);
+  transition:transform 0.3s;
+}
+.metric-card:hover{border-color:var(--border-bright); transform:translateY(-4px);}
+.metric-card:hover::before{transform:scaleX(1);}
+.metric-num {
+  font-family:'Cormorant Garamond', serif;
+  font-size:56px;
+  font-weight:700;
+  color:var(--gold);
+  line-height:1;
+  margin-bottom:8px;
+}
+.metric-label{font-size:12px; color: var(--text-muted); line-height:1.5;}
+
+.value-col{}
+.value-header {
+  font-family:'Cormorant Garamond', serif;
+  font-size:32px;
+  font-weight:600;
+  color:var(--text);
+  line-height:1.2;
+  margin-bottom:32px;
+}
+.value-header em{font-style:italic; color:var(--gold);}
+.value-list{list-style:none;}
+.value-list li {
+  display:flex; gap:14px; align-items:flex-start;
+  padding:16px 0;
+  border-bottom:1px solid var(--border);
+  font-size:14px; color: var(--text-muted); line-height:1.6;
+}
+.value-list li:last-child{border:none;}
+.vcheck {
+  color:var(--gold); font-size:12px;
+  width:20px; height:20px;
+  border:1px solid rgba(244,162,97,0.25);
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  flex-shrink:0; margin-top:1px;
+}
+.quote-block {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-left:3px solid var(--gold);
+  border-radius:0 8px 8px 0;
+  padding:28px 32px;
+  margin-top:24px;
+}
+.quote-text {
+  font-family:'Cormorant Garamond', serif;
+  font-size:18px;
+  font-style:italic;
+  color:var(--text);
+  line-height:1.7;
+  margin-bottom:16px;
+}
+.quote-attribution{font-size:12px; color: var(--text-muted); letter-spacing:0.5px;}
+
+/* ── EXPERIENCE ── */
+.experience{background:var(--bg2);}
+.exp-grid{display:grid; grid-template-columns:200px 1fr; gap:0;}
+.exp-timeline {
+  position:relative;
+  padding-right:40px;
+}
+.exp-timeline::after {
+  content:'';
+  position:absolute; right:0; top:8px; bottom:0;
+  width:1px;
+  background:linear-gradient(180deg, var(--gold) 0%, var(--border) 100%);
+}
+.exp-year-marker{
+  position:relative; margin-bottom:80px;
+}
+.exp-year {
+  font-family:'DM Sans', sans-serif;
+  font-size:11px; letter-spacing:1px;
+  color: var(--text-dim);
+  margin-bottom:6px;
+}
+.exp-dot {
+  position:absolute; right:-49px;
+  top:2px;
+  width:16px; height:16px;
+  background:var(--bg);
+  border:2px solid var(--gold);
+  border-radius:50%;
+  z-index:1;
+}
+.exp-dot.active{background:var(--gold);}
+
+.exp-items{padding-left:40px;}
+.exp-item{margin-bottom:56px; padding-bottom:56px; border-bottom:1px solid var(--border);}
+.exp-item:last-child{border:none; margin-bottom:0; padding-bottom:0;}
+.exp-company-row{display:flex; align-items:baseline; gap:12px; margin-bottom:4px;}
+.exp-company {
+  font-family:'DM Sans', sans-serif;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:0.5px;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+.exp-period{font-family:'DM Sans', sans-serif; font-size:10px; color: var(--text-dim); letter-spacing:0.5px;}
+.exp-title {
+  font-family:'Cormorant Garamond', serif;
+  font-size:26px;
+  font-weight:600;
+  color:var(--text);
+  margin-bottom:20px;
+  line-height:1.2;
+}
+.exp-bullets{list-style:none;}
+.exp-bullets li {
+  font-size:14px; color: var(--text-muted);
+  padding:7px 0 7px 20px;
+  position:relative; line-height:1.7;
+}
+.exp-bullets li::before {
+  content:'';
+  position:absolute; left:0; top:18px;
+  width:8px; height:1px;
+  background:var(--gold);
+}
+
+/* ── TOOLS ── */
+.tools-layout{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;}
+.tool-group{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:24px;
+  transition:border-color 0.2s;
+}
+.tool-group:hover{border-color:var(--border-bright);}
+.tool-group-name {
+  font-size:9px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase;
+  color:var(--gold); margin-bottom:16px;
+  padding-bottom:12px; border-bottom:1px solid var(--border);
+}
+.tool-chips{display:flex; flex-wrap:wrap; gap:8px;}
+.tool-chip {
+  font-family:'DM Sans', sans-serif;
+  font-size:11px; color: var(--text-muted);
+  padding:6px 12px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:3px;
+  transition:all 0.2s;
+}
+.tool-chip:hover{border-color:var(--gold); color:var(--gold);}
+
+/* ── CONTACT ── */
+.contact{background:var(--bg);}
+.contact-layout{display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start;}
+.contact-info p {
+  font-family:'Cormorant Garamond', serif;
+  font-size:18px; font-weight:300;
+  color: var(--text-muted);
+  line-height:1.9;
+  margin-bottom:40px;
+}
+.contact-details{list-style:none; margin-bottom:36px;}
+.contact-details li {
+  display:flex; align-items:center; gap:16px;
+  padding:14px 0;
+  border-bottom:1px solid var(--border);
+  font-size:14px; color: var(--text-muted);
+}
+.contact-details li:last-child{border:none;}
+.ci{font-size:16px; width:20px; text-align:center;}
+.avail-pill {
+  display:inline-flex; align-items:center; gap:8px;
+  padding:10px 20px;
+  border:1px solid rgba(78,205,196,0.3);
+  border-radius:3px;
+  font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase;
+  color:var(--teal);
+  background:rgba(78,205,196,0.05);
+}
+.avail-dot{
+  width:7px; height:7px;
+  background:var(--teal);
+  border-radius:50%;
+  animation:pulse 2s infinite;
+}
+
+.resume-download-card {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:28px 32px;
+  margin-top:28px;
+  display:flex; align-items:center; gap:20px;
+  transition:all 0.3s;
+}
+.resume-download-card:hover{border-color:rgba(244,162,97,0.25);}
+.resume-icon{font-size:28px;}
+.resume-text-wrap{}
+.resume-title{font-size:14px; font-weight:700; color:var(--text); margin-bottom:4px;}
+.resume-sub{font-size:12px; color: var(--text-muted);}
+.resume-btn-sm {
+  margin-left:auto;
+  background:var(--gold);
+  color:#0d0d0f;
+  text-decoration:none;
+  padding:10px 20px;
+  border-radius:3px;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  white-space:nowrap;
+  display:inline-flex; align-items:center; gap:6px;
+  transition:all 0.2s;
+  flex-shrink:0;
+}
+.resume-btn-sm:hover{background:var(--gold-light); transform:translateY(-1px);}
+.resume-btn-sm svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;}
+
+/* Form */
+.contact-form {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:40px;
+}
+.form-heading {
+  font-family:'Cormorant Garamond', serif;
+  font-size:26px; font-weight:600;
+  color:var(--text);
+  margin-bottom:28px;
+}
+.form-field{margin-bottom:20px;}
+.form-field label {
+  display:block; font-size:9px; font-weight:700;
+  letter-spacing:2px; text-transform:uppercase;
+  color: var(--text-muted); margin-bottom:8px;
+}
+.form-field input, .form-field textarea, .form-field select {
+  width:100%;
+  background:var(--bg3);
+  border:1px solid var(--border);
+  border-radius:4px;
+  padding:12px 16px;
+  color:var(--text);
+  font-family:'Syne', sans-serif;
+  font-size:14px;
+  outline:none;
+  transition:border-color 0.2s;
+}
+.form-field input::placeholder, .form-field textarea::placeholder { color: var(--text-dim); }
+.form-field input:focus, .form-field textarea:focus, .form-field select:focus{border-color:var(--gold);}
+.form-field textarea{resize:vertical; min-height:100px; line-height:1.6;}
+.form-field select option{background:var(--bg3); color:var(--text);}
+.btn-send {
+  width:100%;
+  background:var(--gold);
+  color:#0d0d0f;
+  border:none;
+  padding:14px;
+  border-radius:3px;
+  font-family:'Syne', sans-serif;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:all 0.2s;
+}
+.btn-send:hover{background:var(--gold-light); transform:translateY(-1px); box-shadow:0 8px 30px var(--gold-glow);}
+
+/* ── FOOTER ── */
+footer {
+  background:var(--bg);
+  border-top:1px solid var(--border);
+  padding:32px 48px;
+  display:flex; align-items:center; justify-content:space-between;
+  position:relative; z-index:1;
+}
+.footer-name {
+  font-family:'Cormorant Garamond', serif;
+  font-size:18px; font-weight:600;
+  color: var(--text-muted);
+}
+.footer-name span{color:var(--gold);}
+footer p{font-size:12px; color: var(--text-dim); letter-spacing:0.5px;}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from{opacity:0; transform:translateY(24px);}
+  to{opacity:1; transform:translateY(0);}
+}
+@keyframes pulse {
+  0%,100%{opacity:1; transform:scale(1);}
+  50%{opacity:0.5; transform:scale(0.9);}
+}
+.reveal {
+  opacity:0; transform:translateY(24px);
+  transition:opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible{opacity:1; transform:translateY(0);}
+
+/* ── RESPONSIVE ── */
+@media(max-width:960px){
+  nav{padding:0 24px;}
+  .nav-links{display:none;}
+  .hero{grid-template-columns:1fr; padding:100px 24px 48px; gap:48px;}
+  section{padding:72px 24px;}
+  .services-grid{grid-template-columns:1fr;}
+  .portfolio-grid{grid-template-columns:1fr;}
+  .how-grid{grid-template-columns:1fr 1fr;}
+  .results-wrap{grid-template-columns:1fr;}
+  .metrics-grid{grid-template-columns:1fr 1fr;}
+  .exp-grid{grid-template-columns:1fr;}
+  .exp-timeline{display:none;}
+  .exp-items{padding-left:0;}
+  .tools-layout{grid-template-columns:1fr 1fr;}
+  .contact-layout{grid-template-columns:1fr;}
+  footer{flex-direction:column; gap:12px; text-align:center;}
+  .resume-download-card{flex-wrap:wrap;}
+  .resume-btn-sm{margin-left:0;}
+}
+@media(max-width:600px){
+  .tools-layout{grid-template-columns:1fr;}
+  .metrics-grid{grid-template-columns:1fr;}
+  .portfolio-grid{grid-template-columns:1fr;}
+  .how-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<div id="scroll-progress"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="mesh-1"></div>
+<div class="mesh-2"></div>
+<div class="mesh-3"></div>
+<div class="mesh-4"></div>
+<div class="mesh-5"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Catrina <span>Melchor</span></div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#how">Process</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">
+      <span class="hero-tag-dot"></span>
+      Available for Remote Work · Global Clients Welcome
+    </div>
+    <h1 class="hero-title">
+      Your detail-driven
+      <em>VA & Client Success</em>
+      Partner.
+    </h1>
+    <div class="hero-line"></div>
+    <p class="hero-sub">Virtual Assistant · CRM Expert · Workflow Automation</p>
+    <p class="hero-desc">I help businesses run smoother, serve clients better, and spend less time on manual tasks — backed by 3 years at ISS STOXX, Financial Times, and LSEG.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-gold">Work With Me →</a>
+      <a href="#results" class="btn-outline">See Results ↓</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="stats-stack">
+      <div class="companies-row">
+        <span class="companies-label">Experience at</span>
+        <span class="company-badge">ISS STOXX</span>
+        <span class="company-badge">Financial Times</span>
+        <span class="company-badge">LSEG</span>
+      </div>
+      <div class="stat-hero">
+        <div class="stat-num-lg">90%</div>
+        <div>
+          <div class="stat-info-label">Reduction in Manual Task Time</div>
+          <div class="stat-info-sub">Built Excel VBA macro — 45 min workflow down to under 5 min, saving 8+ hours per week</div>
+        </div>
+      </div>
+      <div class="stat-hero teal">
+        <div class="stat-num-lg">95%+</div>
+        <div>
+          <div class="stat-info-label">Data Accuracy Rate</div>
+          <div class="stat-info-sub">Maintained across all client-facing systems and account audits</div>
+        </div>
+      </div>
+      <div class="stat-hero violet">
+        <div class="stat-num-lg">3 yrs</div>
+        <div>
+          <div class="stat-info-label">Global Remote Experience</div>
+          <div class="stat-info-sub">Supporting US, AU, and UK clients across financial data firms</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio-section" id="portfolio">
+  <div class="section-label">02.5 — Real Work</div>
+  <h2 class="section-title">Portfolio <em>samples</em></h2>
+  <div class="portfolio-grid reveal">
+
+    <!-- Card 1: VBA Macro -->
+    <div class="portfolio-card">
+      <div class="pdf-thumb">
+        <svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a1f12"/><stop offset="100%" stop-color="#0d3320"/></linearGradient>
+            <linearGradient id="g1b" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a5c28" stop-opacity="1"/><stop offset="100%" stop-color="#0f3a18" stop-opacity="1"/></linearGradient>
+          </defs>
+          <rect width="560" height="220" fill="url(#g1a)"/>
+          <!-- grid lines -->
+          <line x1="0" y1="44" x2="560" y2="44" stroke="#1a4a20" stroke-width="1"/>
+          <line x1="0" y1="66" x2="560" y2="66" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="0" y1="88" x2="560" y2="88" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="0" y1="110" x2="560" y2="110" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="0" y1="132" x2="560" y2="132" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="0" y1="154" x2="560" y2="154" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="0" y1="176" x2="560" y2="176" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <!-- col lines -->
+          <line x1="80" y1="0" x2="80" y2="220" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="180" y1="0" x2="180" y2="220" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="280" y1="0" x2="280" y2="220" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="380" y1="0" x2="380" y2="220" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <line x1="480" y1="0" x2="480" y2="220" stroke="#1a4a20" stroke-width="0.5" opacity="0.6"/>
+          <!-- Header row -->
+          <rect x="0" y="0" width="560" height="44" fill="url(#g1b)"/>
+          <text x="16" y="27" font-family="monospace" font-size="11" fill="#4ade80" font-weight="700">Excel VBA — AutoVlookup Macro</text>
+          <text x="16" y="39" font-family="monospace" font-size="8" fill="#86efac" opacity="0.7">Public Sub AutoVlookup_TwoFiles_Simple()</text>
+          <!-- code lines -->
+          <text x="16" y="60" font-family="monospace" font-size="8" fill="#6ee7b7">  Dim mainFile As Variant, lookupFile As Variant</text>
+          <text x="16" y="74" font-family="monospace" font-size="8" fill="#6ee7b7">  Dim wbMain As Workbook, wbLookup As Workbook</text>
+          <text x="16" y="88" font-family="monospace" font-size="8" fill="#a3e635">  mainFile = Application.GetOpenFilename<tspan fill="#fbbf24">("Excel...")</tspan></text>
+          <text x="16" y="102" font-family="monospace" font-size="8" fill="#6ee7b7">  Set wbMain = Workbooks.Open(mainFile)</text>
+          <text x="16" y="116" font-family="monospace" font-size="8" fill="#a3e635">  lookupFile = Application.GetOpenFilename<tspan fill="#fbbf24">("Excel...")</tspan></text>
+          <text x="16" y="130" font-family="monospace" font-size="8" fill="#6ee7b7">  Set wbLookup = Workbooks.Open(lookupFile)</text>
+          <text x="16" y="144" font-family="monospace" font-size="8" fill="#86efac" opacity="0.6">  ' Column F — VLOOKUP from client source file</text>
+          <text x="16" y="158" font-family="monospace" font-size="8" fill="#6ee7b7">  wsMain.Range("F2:F" &amp; lastRow).Formula = _</text>
+          <text x="16" y="172" font-family="monospace" font-size="8" fill="#fbbf24">    "=VLOOKUP([@ISIN],[Lookup.xlsx],3,0)"</text>
+          <text x="16" y="186" font-family="monospace" font-size="8" fill="#86efac" opacity="0.6">  ' Format Col K to 1 decimal place</text>
+          <text x="16" y="200" font-family="monospace" font-size="8" fill="#6ee7b7">  wsMain.Range("K2:K" &amp; lastRow).NumberFormat = "0.0"</text>
+          <!-- stat badges right side -->
+          <rect x="400" y="55" width="148" height="44" rx="6" fill="rgba(74,222,128,0.08)" stroke="#4ade80" stroke-width="0.5" stroke-opacity="0.4"/>
+          <text x="474" y="73" font-family="sans-serif" font-size="20" fill="#4ade80" font-weight="800" text-anchor="middle">90%</text>
+          <text x="474" y="88" font-family="sans-serif" font-size="8" fill="#86efac" text-anchor="middle">Less manual work</text>
+          <rect x="400" y="108" width="148" height="44" rx="6" fill="rgba(251,191,36,0.08)" stroke="#fbbf24" stroke-width="0.5" stroke-opacity="0.4"/>
+          <text x="474" y="126" font-family="sans-serif" font-size="20" fill="#fbbf24" font-weight="800" text-anchor="middle">&lt;5 min</text>
+          <text x="474" y="141" font-family="sans-serif" font-size="8" fill="#fde68a" text-anchor="middle">Was 45 min</text>
+          <rect x="400" y="161" width="148" height="44" rx="6" fill="rgba(74,222,128,0.08)" stroke="#4ade80" stroke-width="0.5" stroke-opacity="0.4"/>
+          <text x="474" y="179" font-family="sans-serif" font-size="20" fill="#4ade80" font-weight="800" text-anchor="middle">8+ hrs</text>
+          <text x="474" y="194" font-family="sans-serif" font-size="8" fill="#86efac" text-anchor="middle">Saved per week</text>
+          <!-- DONE popup -->
+          <rect x="90" y="82" width="300" height="56" rx="5" fill="#0f3a18" stroke="#4ade80" stroke-width="1" stroke-opacity="0.6"/>
+          <circle cx="112" cy="110" r="10" fill="#1a5c28" stroke="#4ade80" stroke-width="1"/>
+          <text x="112" y="114" font-family="sans-serif" font-size="11" fill="#4ade80" text-anchor="middle">✓</text>
+          <text x="132" y="105" font-family="sans-serif" font-size="9" fill="#86efac" font-weight="700">DONE! Sheet1 rebuilt, Column C added</text>
+          <text x="132" y="119" font-family="sans-serif" font-size="9" fill="#6ee7b7">with VLOOKUP, F/G filled, K → 1 decimal.</text>
+        </svg>
+        <div class="thumb-overlay"><div class="thumb-overlay-label">▶ View Case Study</div></div>
+      </div>
+      <div class="portfolio-meta">
+        <div class="portfolio-card-tag">Automation · Excel VBA · Workflow</div>
+        <div class="portfolio-title">Excel VBA Macro: 45 Min → Under 5</div>
+        <div class="portfolio-desc">Built a macro (Excel + Microsoft Copilot) that automated a 9-step manual workflow. 90% less manual work, 95%+ accuracy, 8+ hours saved per week — one click does it all.</div>
+        <div class="portfolio-actions">
+          <button class="btn-view primary" data-action="view" data-pdf="https://drive.google.com/file/d/1RJP5ptk9VB4LRO3G1SOwhYCfHCa5g7NL/preview" data-title="Excel VBA Automation Case Study">View Case Study</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2: Client Onboarding Tracker -->
+    <div class="portfolio-card">
+      <div class="pdf-thumb">
+        <svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g2a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071026"/><stop offset="100%" stop-color="#0b1a3a"/></linearGradient>
+          </defs>
+          <rect width="560" height="220" fill="url(#g2a)"/>
+          <!-- Header -->
+          <rect x="0" y="0" width="560" height="36" fill="#0f2a5a"/>
+          <text x="16" y="23" font-family="sans-serif" font-size="11" fill="#93c5fd" font-weight="700">CLIENT ONBOARDING TRACKER</text>
+          <text x="420" y="23" font-family="sans-serif" font-size="8" fill="#60a5fa" opacity="0.8">Jira-Style Board View</text>
+          <!-- Column headers -->
+          <rect x="8" y="42" width="120" height="20" rx="3" fill="#1e3a6e"/>
+          <text x="68" y="56" font-family="sans-serif" font-size="8" fill="#93c5fd" font-weight="700" text-anchor="middle">TODO</text>
+          <rect x="136" y="42" width="120" height="20" rx="3" fill="#1e3a6e"/>
+          <text x="196" y="56" font-family="sans-serif" font-size="8" fill="#93c5fd" font-weight="700" text-anchor="middle">IN PROGRESS</text>
+          <rect x="264" y="42" width="120" height="20" rx="3" fill="#1e3a6e"/>
+          <text x="324" y="56" font-family="sans-serif" font-size="8" fill="#93c5fd" font-weight="700" text-anchor="middle">REVIEW</text>
+          <rect x="392" y="42" width="120" height="20" rx="3" fill="#1e3a6e"/>
+          <text x="452" y="56" font-family="sans-serif" font-size="8" fill="#4ade80" font-weight="700" text-anchor="middle">DONE ✓</text>
+          <!-- TODO cards -->
+          <rect x="8" y="68" width="120" height="36" rx="4" fill="#0d2a52" stroke="#1e3a6e" stroke-width="1"/>
+          <rect x="8" y="68" width="3" height="36" rx="2" fill="#f59e0b"/>
+          <text x="18" y="82" font-family="sans-serif" font-size="8" fill="#bfdbfe">License Creation</text>
+          <text x="18" y="95" font-family="sans-serif" font-size="7" fill="#60a5fa" opacity="0.7">ACC-007 · Due Jun 3</text>
+          <rect x="8" y="110" width="120" height="36" rx="4" fill="#0d2a52" stroke="#1e3a6e" stroke-width="1"/>
+          <rect x="8" y="110" width="3" height="36" rx="2" fill="#f59e0b"/>
+          <text x="18" y="124" font-family="sans-serif" font-size="8" fill="#bfdbfe">Credential Delivery</text>
+          <text x="18" y="137" font-family="sans-serif" font-size="7" fill="#60a5fa" opacity="0.7">ACC-008 · Due Jun 5</text>
+          <!-- IN PROGRESS cards -->
+          <rect x="136" y="68" width="120" height="36" rx="4" fill="#0d2a52" stroke="#1e3a6e" stroke-width="1"/>
+          <rect x="136" y="68" width="3" height="36" rx="2" fill="#3b82f6"/>
+          <text x="146" y="82" font-family="sans-serif" font-size="8" fill="#bfdbfe">Account Setup</text>
+          <text x="146" y="95" font-family="sans-serif" font-size="7" fill="#60a5fa" opacity="0.7">ACC-005 · M. Santos</text>
+          <rect x="136" y="110" width="120" height="36" rx="4" fill="#0d2a52" stroke="#1e3a6e" stroke-width="1"/>
+          <rect x="136" y="110" width="3" height="36" rx="2" fill="#3b82f6"/>
+          <text x="146" y="124" font-family="sans-serif" font-size="8" fill="#bfdbfe">IP Whitelisting</text>
+          <text x="146" y="137" font-family="sans-serif" font-size="7" fill="#60a5fa" opacity="0.7">ACC-006 · R. Dela Cruz</text>
+          <!-- REVIEW cards -->
+          <rect x="264" y="68" width="120" height="36" rx="4" fill="#0d2a52" stroke="#1e3a6e" stroke-width="1"/>
+          <rect x="264" y="68" width="3" height="36" rx="2" fill="#a855f7"/>
+          <text x="274" y="82" font-family="sans-serif" font-size="8" fill="#bfdbfe">Data Verification</text>
+          <text x="274" y="95" font-family="sans-serif" font-size="7" fill="#c4b5fd" opacity="0.8">ACC-003 · High Priority</text>
+          <!-- DONE cards -->
+          <rect x="392" y="68" width="120" height="36" rx="4" fill="#052a14" stroke="#166534" stroke-width="1"/>
+          <rect x="392" y="68" width="3" height="36" rx="2" fill="#4ade80"/>
+          <text x="402" y="82" font-family="sans-serif" font-size="8" fill="#86efac">Onboarding Call</text>
+          <text x="402" y="95" font-family="sans-serif" font-size="7" fill="#4ade80" opacity="0.8">ACC-001 ✓ Complete</text>
+          <rect x="392" y="110" width="120" height="36" rx="4" fill="#052a14" stroke="#166534" stroke-width="1"/>
+          <rect x="392" y="110" width="3" height="36" rx="2" fill="#4ade80"/>
+          <text x="402" y="124" font-family="sans-serif" font-size="8" fill="#86efac">Contract Signed</text>
+          <text x="402" y="137" font-family="sans-serif" font-size="7" fill="#4ade80" opacity="0.8">ACC-002 ✓ Complete</text>
+          <!-- Bottom summary bar -->
+          <rect x="0" y="160" width="560" height="60" fill="rgba(15,42,90,0.5)"/>
+          <text x="16" y="180" font-family="sans-serif" font-size="8" fill="#60a5fa" font-weight="700" text-transform="uppercase">MONTHLY SUMMARY</text>
+          <text x="16" y="196" font-family="sans-serif" font-size="9" fill="#bfdbfe">Clients this month:</text>
+          <text x="120" y="196" font-family="sans-serif" font-size="13" fill="#4ade80" font-weight="700">8</text>
+          <text x="160" y="196" font-family="sans-serif" font-size="9" fill="#bfdbfe">Avg. SLA:</text>
+          <text x="220" y="196" font-family="sans-serif" font-size="13" fill="#4ade80" font-weight="700">2.1 days</text>
+          <text x="290" y="196" font-family="sans-serif" font-size="9" fill="#bfdbfe">On-time delivery:</text>
+          <text x="390" y="196" font-family="sans-serif" font-size="13" fill="#fbbf24" font-weight="700">100%</text>
+          <text x="16" y="211" font-family="sans-serif" font-size="7" fill="#60a5fa" opacity="0.7">7 subtasks tracked per client · License → Account → IP → Verification → Delivery → QA → Close</text>
+        </svg>
+        <div class="thumb-overlay"><div class="thumb-overlay-label">▶ View Sample</div></div>
+      </div>
+      <div class="portfolio-meta">
+        <div class="portfolio-card-tag">Operations · Jira · Onboarding</div>
+        <div class="portfolio-title">Client Onboarding Tracker: Jira-Style Board</div>
+        <div class="portfolio-desc">Multi-sheet tracker managing 7 subtasks per client — from license creation to credential delivery. Includes Jira-style board view, deadline tracking, and SLA monitoring.</div>
+        <div class="portfolio-actions">
+          <button class="btn-view primary" data-action="view" data-pdf="https://drive.google.com/file/d/19O6CwRjQiMOpKKAc3a15HyiMDSMCNMCA/preview" data-title="Client Onboarding Tracker">View Sample</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3: Email Management SOP -->
+    <div class="portfolio-card">
+      <div class="pdf-thumb">
+        <svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g3a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1520"/><stop offset="100%" stop-color="#0a1e30"/></linearGradient>
+          </defs>
+          <rect width="560" height="220" fill="url(#g3a)"/>
+          <!-- Outlook-style sidebar -->
+          <rect x="0" y="0" width="130" height="220" fill="#0e1e30"/>
+          <rect x="0" y="0" width="130" height="36" fill="#1a3550"/>
+          <text x="65" y="23" font-family="sans-serif" font-size="10" fill="#93c5fd" font-weight="700" text-anchor="middle">📁 Shared Inbox</text>
+          <!-- Folder items -->
+          <rect x="6" y="42" width="118" height="20" rx="3" fill="rgba(96,165,250,0.12)"/>
+          <text x="22" y="56" font-family="sans-serif" font-size="9" fill="#93c5fd">📥 Inbox</text>
+          <rect x="14" y="68" width="110" height="18" rx="3" fill="rgba(74,222,128,0.08)"/>
+          <text x="28" y="80" font-family="sans-serif" font-size="8" fill="#86efac">📂 CS Team</text>
+          <rect x="14" y="90" width="110" height="18" rx="3" fill="rgba(255,255,255,0.03)"/>
+          <text x="28" y="102" font-family="sans-serif" font-size="8" fill="#64748b">📂 CSM - Anna</text>
+          <rect x="14" y="112" width="110" height="18" rx="3" fill="rgba(255,255,255,0.03)"/>
+          <text x="28" y="124" font-family="sans-serif" font-size="8" fill="#64748b">📂 CSM - Ben</text>
+          <rect x="14" y="134" width="110" height="18" rx="3" fill="rgba(255,255,255,0.03)"/>
+          <text x="28" y="146" font-family="sans-serif" font-size="8" fill="#64748b">📂 CSM - Carlos</text>
+          <rect x="14" y="156" width="110" height="18" rx="3" fill="rgba(251,191,36,0.08)"/>
+          <text x="28" y="168" font-family="sans-serif" font-size="8" fill="#fbbf24">📁 Cases</text>
+          <rect x="22" y="178" width="102" height="16" rx="3" fill="rgba(251,191,36,0.05)"/>
+          <text x="36" y="190" font-family="sans-serif" font-size="7" fill="#fde68a" opacity="0.8">↳ Working</text>
+          <rect x="22" y="198" width="102" height="16" rx="3" fill="rgba(74,222,128,0.05)"/>
+          <text x="36" y="210" font-family="sans-serif" font-size="7" fill="#86efac" opacity="0.8">↳ Resolved ✓</text>
+          <!-- Main pane -->
+          <rect x="130" y="0" width="430" height="36" fill="#1a3550"/>
+          <text x="148" y="22" font-family="sans-serif" font-size="10" fill="#bfdbfe" font-weight="700">EMAIL MANAGEMENT SOP — Outlook + Salesforce</text>
+          <!-- Rule rows -->
+          <text x="148" y="56" font-family="sans-serif" font-size="8" fill="#64748b" font-weight="700">AUTO-FILTER RULES</text>
+          <!-- Rule 1 -->
+          <rect x="138" y="62" width="418" height="22" rx="3" fill="rgba(96,165,250,0.06)" stroke="rgba(96,165,250,0.15)" stroke-width="0.5"/>
+          <text x="148" y="77" font-family="sans-serif" font-size="8" fill="#60a5fa">When:</text>
+          <text x="184" y="77" font-family="sans-serif" font-size="8" fill="#bfdbfe">Sent To = cs-team@company.com</text>
+          <text x="360" y="77" font-family="sans-serif" font-size="8" fill="#6ee7b7">→ Move to CS Team folder</text>
+          <!-- Rule 2 -->
+          <rect x="138" y="88" width="418" height="22" rx="3" fill="rgba(96,165,250,0.06)" stroke="rgba(96,165,250,0.15)" stroke-width="0.5"/>
+          <text x="148" y="103" font-family="sans-serif" font-size="8" fill="#60a5fa">When:</text>
+          <text x="184" y="103" font-family="sans-serif" font-size="8" fill="#bfdbfe">From = anna@company.com</text>
+          <text x="360" y="103" font-family="sans-serif" font-size="8" fill="#6ee7b7">→ Move to CSM - Anna</text>
+          <!-- Rule 3 -->
+          <rect x="138" y="114" width="418" height="22" rx="3" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.15)" stroke-width="0.5"/>
+          <text x="148" y="129" font-family="sans-serif" font-size="8" fill="#fbbf24">Case ID:</text>
+          <text x="196" y="129" font-family="sans-serif" font-size="8" fill="#bfdbfe">Subject contains [CASE]</text>
+          <text x="360" y="129" font-family="sans-serif" font-size="8" fill="#fde68a">→ Move to Cases › Working</text>
+          <!-- Checklist -->
+          <text x="148" y="152" font-family="sans-serif" font-size="8" fill="#64748b" font-weight="700">CASE WORKFLOW CHECKLIST</text>
+          <text x="148" y="168" font-family="sans-serif" font-size="8" fill="#4ade80">☑</text><text x="162" y="168" font-family="sans-serif" font-size="8" fill="#86efac"> Auto-sorted to correct folder</text>
+          <text x="148" y="182" font-family="sans-serif" font-size="8" fill="#4ade80">☑</text><text x="162" y="182" font-family="sans-serif" font-size="8" fill="#86efac"> Case moved to Working</text>
+          <text x="310" y="168" font-family="sans-serif" font-size="8" fill="#4ade80">☑</text><text x="324" y="168" font-family="sans-serif" font-size="8" fill="#86efac"> Salesforce fields updated</text>
+          <text x="310" y="182" font-family="sans-serif" font-size="8" fill="#4ade80">☑</text><text x="324" y="182" font-family="sans-serif" font-size="8" fill="#86efac"> Status = Closed in SF</text>
+          <text x="148" y="196" font-family="sans-serif" font-size="8" fill="#fbbf24">☐</text><text x="162" y="196" font-family="sans-serif" font-size="8" fill="#94a3b8"> Client follow-up sent</text>
+          <!-- zero emails badge -->
+          <rect x="440" y="148" width="108" height="42" rx="6" fill="rgba(74,222,128,0.08)" stroke="#4ade80" stroke-width="0.5" stroke-opacity="0.5"/>
+          <text x="494" y="168" font-family="sans-serif" font-size="18" fill="#4ade80" font-weight="800" text-anchor="middle">0</text>
+          <text x="494" y="183" font-family="sans-serif" font-size="7" fill="#86efac" text-anchor="middle">Missed emails</text>
+        </svg>
+        <div class="thumb-overlay"><div class="thumb-overlay-label">▶ View SOP</div></div>
+      </div>
+      <div class="portfolio-meta">
+        <div class="portfolio-card-tag">SOP · Outlook · Salesforce</div>
+        <div class="portfolio-title">Email Management SOP: Zero Missed Emails</div>
+        <div class="portfolio-desc">Built a full inbox system with Outlook auto-filter rules — routing CS team, CSM, and client case emails automatically. End-to-end case workflow from inbox to Salesforce closure.</div>
+        <div class="portfolio-actions">
+          <button class="btn-view primary" data-action="view" data-pdf="https://drive.google.com/file/d/1NTWrfX-0WU6Pxvgu4H5WtWpHF8pQorBI/preview" data-title="Email Management SOP">View SOP</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4: Data Audit & CRM -->
+    <div class="portfolio-card">
+      <div class="pdf-thumb">
+        <svg viewBox="0 0 560 220" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g4a" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a0f1e"/><stop offset="100%" stop-color="#0d1530"/></linearGradient>
+            <linearGradient id="g4hdr" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a2a5a"/><stop offset="100%" stop-color="#0d2048"/></linearGradient>
+          </defs>
+          <rect width="560" height="220" fill="url(#g4a)"/>
+          <!-- Header -->
+          <rect x="0" y="0" width="560" height="32" fill="url(#g4hdr)"/>
+          <text x="16" y="21" font-family="sans-serif" font-size="10" fill="#93c5fd" font-weight="700">SALESFORCE CRM — Account &amp; Case Monitoring View</text>
+          <!-- Sub-header row -->
+          <rect x="0" y="32" width="560" height="20" fill="#0f1e40"/>
+          <text x="8" y="46" font-family="sans-serif" font-size="7.5" fill="#60a5fa" font-weight="700">SF ID</text>
+          <text x="68" y="46" font-family="sans-serif" font-size="7.5" fill="#60a5fa" font-weight="700">COMPANY</text>
+          <text x="178" y="46" font-family="sans-serif" font-size="7.5" fill="#60a5fa" font-weight="700">PRODUCT</text>
+          <text x="248" y="46" font-family="sans-serif" font-size="7.5" fill="#60a5fa" font-weight="700">TYPE</text>
+          <text x="308" y="46" font-family="sans-serif" font-size="7.5" fill="#60a5fa" font-weight="700">OPP. STAGE</text>
+          <text x="388" y="46" font-family="sans-serif" font-size="7.5" fill="#60a5fa" font-weight="700">CASE STATUS</text>
+          <text x="470" y="46" font-family="sans-serif" font-size="7.5" fill="#60a5fa" font-weight="700">NOTES</text>
+          <!-- Row 1 -->
+          <rect x="0" y="52" width="560" height="24" fill="rgba(255,255,255,0.02)"/>
+          <text x="8" y="68" font-family="monospace" font-size="7.5" fill="#64748b">SF-00100</text>
+          <text x="68" y="68" font-family="sans-serif" font-size="8" fill="#bfdbfe">Acme Capital</text>
+          <text x="178" y="68" font-family="sans-serif" font-size="8" fill="#94a3b8">Mkt Analytics</text>
+          <text x="248" y="68" font-family="sans-serif" font-size="8" fill="#86efac">Active</text>
+          <text x="308" y="68" font-family="sans-serif" font-size="8" fill="#4ade80">Closed Won</text>
+          <rect x="386" y="56" width="76" height="14" rx="7" fill="rgba(74,222,128,0.12)" stroke="#4ade80" stroke-width="0.5"/>
+          <text x="424" y="67" font-family="sans-serif" font-size="7" fill="#4ade80" text-anchor="middle" font-weight="700">No Open Cases</text>
+          <text x="470" y="68" font-family="sans-serif" font-size="7" fill="#64748b">Renewal due Q3</text>
+          <!-- Row 2 -->
+          <rect x="0" y="76" width="560" height="24" fill="rgba(59,130,246,0.04)"/>
+          <text x="8" y="92" font-family="monospace" font-size="7.5" fill="#64748b">SF-00101</text>
+          <text x="68" y="92" font-family="sans-serif" font-size="8" fill="#bfdbfe">Frontier Asset</text>
+          <text x="178" y="92" font-family="sans-serif" font-size="8" fill="#94a3b8">Data Intel</text>
+          <text x="248" y="92" font-family="sans-serif" font-size="8" fill="#86efac">Active</text>
+          <text x="308" y="92" font-family="sans-serif" font-size="8" fill="#4ade80">Closed Won</text>
+          <rect x="386" y="80" width="76" height="14" rx="7" fill="rgba(251,191,36,0.12)" stroke="#fbbf24" stroke-width="0.5"/>
+          <text x="424" y="91" font-family="sans-serif" font-size="7" fill="#fbbf24" text-anchor="middle" font-weight="700">1 Open Case</text>
+          <text x="470" y="92" font-family="sans-serif" font-size="7" fill="#fbbf24">Low usage — flag</text>
+          <!-- Row 3 -->
+          <rect x="0" y="100" width="560" height="24" fill="rgba(255,255,255,0.02)"/>
+          <text x="8" y="116" font-family="monospace" font-size="7.5" fill="#64748b">SF-00103</text>
+          <text x="68" y="116" font-family="sans-serif" font-size="8" fill="#bfdbfe">BluePeak Inv.</text>
+          <text x="178" y="116" font-family="sans-serif" font-size="8" fill="#94a3b8">Mixed</text>
+          <text x="248" y="116" font-family="sans-serif" font-size="8" fill="#86efac">Active</text>
+          <text x="308" y="116" font-family="sans-serif" font-size="8" fill="#4ade80">Closed Won</text>
+          <rect x="386" y="104" width="76" height="14" rx="7" fill="rgba(74,222,128,0.12)" stroke="#4ade80" stroke-width="0.5"/>
+          <text x="424" y="115" font-family="sans-serif" font-size="7" fill="#4ade80" text-anchor="middle" font-weight="700">No Open Cases</text>
+          <text x="470" y="116" font-family="sans-serif" font-size="7" fill="#64748b">High engagement</text>
+          <!-- Row 4 -->
+          <rect x="0" y="124" width="560" height="24" fill="rgba(239,68,68,0.04)"/>
+          <text x="8" y="140" font-family="monospace" font-size="7.5" fill="#64748b">SF-00104</text>
+          <text x="68" y="140" font-family="sans-serif" font-size="8" fill="#bfdbfe">Meridian Fund</text>
+          <text x="178" y="140" font-family="sans-serif" font-size="8" fill="#94a3b8">Data Analytics</text>
+          <text x="248" y="140" font-family="sans-serif" font-size="8" fill="#86efac">Active</text>
+          <text x="308" y="140" font-family="sans-serif" font-size="8" fill="#4ade80">Closed Won</text>
+          <rect x="386" y="128" width="76" height="14" rx="7" fill="rgba(239,68,68,0.15)" stroke="#ef4444" stroke-width="0.5"/>
+          <text x="424" y="139" font-family="sans-serif" font-size="7" fill="#f87171" text-anchor="middle" font-weight="700">3 Open Cases</text>
+          <text x="470" y="140" font-family="sans-serif" font-size="7" fill="#f87171">Escalated ⚠</text>
+          <!-- Row 5 -->
+          <rect x="0" y="148" width="560" height="24" fill="rgba(255,255,255,0.02)"/>
+          <text x="8" y="164" font-family="monospace" font-size="7.5" fill="#64748b">SF-00107</text>
+          <text x="68" y="164" font-family="sans-serif" font-size="8" fill="#bfdbfe">Summit Analytics</text>
+          <text x="178" y="164" font-family="sans-serif" font-size="8" fill="#94a3b8">Data Intel</text>
+          <text x="248" y="164" font-family="sans-serif" font-size="7.5" fill="#fbbf24">Potential</text>
+          <text x="308" y="164" font-family="sans-serif" font-size="8" fill="#a78bfa">Proposal Sent</text>
+          <rect x="386" y="152" width="76" height="14" rx="7" fill="rgba(165,243,252,0.08)" stroke="#67e8f9" stroke-width="0.5"/>
+          <text x="424" y="163" font-family="sans-serif" font-size="7" fill="#67e8f9" text-anchor="middle" font-weight="700">Pending Sign</text>
+          <text x="470" y="164" font-family="sans-serif" font-size="7" fill="#64748b">Lead — awaiting</text>
+          <!-- Bottom stats -->
+          <rect x="0" y="172" width="560" height="48" fill="rgba(15,32,64,0.8)"/>
+          <text x="16" y="188" font-family="sans-serif" font-size="7" fill="#60a5fa" font-weight="700">DATA AUDIT SUMMARY</text>
+          <text x="16" y="204" font-family="sans-serif" font-size="8" fill="#bfdbfe">Total Accounts:</text><text x="112" y="204" font-family="sans-serif" font-size="11" fill="#4ade80" font-weight="700"> 9</text>
+          <text x="170" y="204" font-family="sans-serif" font-size="8" fill="#bfdbfe">Discrepancies:</text><text x="256" y="204" font-family="sans-serif" font-size="11" fill="#f87171" font-weight="700"> 2</text>
+          <text x="310" y="204" font-family="sans-serif" font-size="8" fill="#bfdbfe">Verified Clean:</text><text x="400" y="204" font-family="sans-serif" font-size="11" fill="#4ade80" font-weight="700"> 7</text>
+          <text x="450" y="204" font-family="sans-serif" font-size="8" fill="#bfdbfe">Escalated:</text><text x="508" y="204" font-family="sans-serif" font-size="11" fill="#fbbf24" font-weight="700"> 1</text>
+          <text x="16" y="215" font-family="sans-serif" font-size="7" fill="#60a5fa" opacity="0.6">Cross-checked against internal system, Salesforce, and client subscription records</text>
+        </svg>
+        <div class="thumb-overlay"><div class="thumb-overlay-label">▶ View Sample</div></div>
+      </div>
+      <div class="portfolio-meta">
+        <div class="portfolio-card-tag">CRM · Data Audit · Salesforce</div>
+        <div class="portfolio-title">Data Audit & CRM: Salesforce Monitoring System</div>
+        <div class="portfolio-desc">Monthly client data audits — usage tracking, subscription accuracy, discrepancy flagging, and routing corrections to Data Ops. Daily Salesforce monitoring across active, potential, and past accounts.</div>
+        <div class="portfolio-actions">
+          <button class="btn-view primary" data-action="view" data-pdf="https://drive.google.com/file/d/1-hSZp9aVbWThElbawOt3dhICL6sU2xPX/preview" data-title="Data Audit & CRM Sample">View Sample</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW I WORK -->
+<section class="how-section" id="how">
+  <div class="section-label">02.8 — Process</div>
+  <h2 class="section-title">How I <em>work</em></h2>
+  <div class="how-grid reveal">
+    <div class="how-step">
+      <div class="how-num">01</div>
+      <div class="how-icon">🎯</div>
+      <div class="how-title">Understand the Goal</div>
+      <div class="how-desc">I start by getting clear on what success looks like for you — your tools, your team, and the exact problems you need solved. No guesswork, no wasted time.</div>
+    </div>
+    <div class="how-step">
+      <div class="how-num">02</div>
+      <div class="how-icon">🗺️</div>
+      <div class="how-title">Map the Workflow</div>
+      <div class="how-desc">I audit the current process and identify exactly where time is being lost, where errors happen, and where automation or SOPs will have the biggest impact.</div>
+    </div>
+    <div class="how-step">
+      <div class="how-num">03</div>
+      <div class="how-icon">⚡</div>
+      <div class="how-title">Build & Automate</div>
+      <div class="how-desc">I execute — building trackers, macros, SOPs, or CRM workflows. Everything is documented so it runs without me and can be handed off to any team member.</div>
+    </div>
+    <div class="how-step">
+      <div class="how-num">04</div>
+      <div class="how-icon">📈</div>
+      <div class="how-title">Report & Improve</div>
+      <div class="how-desc">I track results, surface insights, and keep you updated proactively. If something can be improved further, I flag it — you'll never have to chase me for updates.</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="marquee-dot">●</span> Client Onboarding</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Salesforce CRM</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Excel VBA Automation</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Data Auditing</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Workflow Automation</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> GoHighLevel</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Email Management</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Zapier</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Operations Support</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Remote Ready</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Client Onboarding</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Salesforce CRM</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Excel VBA Automation</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Data Auditing</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Workflow Automation</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> GoHighLevel</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Email Management</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Zapier</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Operations Support</span>
+    <span class="marquee-item"><span class="marquee-dot">●</span> Remote Ready</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-label">01 — What I Do</div>
+  <h2 class="section-title">Services I <em>specialize</em> in</h2>
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <div class="service-num">001</div>
+      <div class="service-icon-wrap">🚀</div>
+      <div class="service-name">Client Onboarding & Account Management</div>
+      <p class="service-desc">End-to-end onboarding for new clients — account setup, license creation, credential delivery, renewals, and ongoing account management. Zero dropped balls.</p>
+      <div class="service-tags">
+        <span class="s-tag">Onboarding</span>
+        <span class="s-tag">Account Setup</span>
+        <span class="s-tag">Renewals</span>
+        <span class="s-tag">CRM</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">002</div>
+      <div class="service-icon-wrap">⚙️</div>
+      <div class="service-name">Workflow Automation & Admin Support</div>
+      <p class="service-desc">I build automations using Excel VBA, Zapier, and AI tools that eliminate repetitive manual tasks. Full admin support: inbox, calendar, documentation, SOPs.</p>
+      <div class="service-tags">
+        <span class="s-tag">Excel VBA</span>
+        <span class="s-tag">Zapier</span>
+        <span class="s-tag">Copilot</span>
+        <span class="s-tag">Inbox Mgmt</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">003</div>
+      <div class="service-icon-wrap">🗂️</div>
+      <div class="service-name">CRM Management & Data Accuracy</div>
+      <p class="service-desc">Expert management of Salesforce, GoHighLevel, and Guardian. Clean data, organized pipelines, accurate reporting — so you can make confident decisions.</p>
+      <div class="service-tags">
+        <span class="s-tag">Salesforce</span>
+        <span class="s-tag">GoHighLevel</span>
+        <span class="s-tag">Guardian</span>
+        <span class="s-tag">Reporting</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">004</div>
+      <div class="service-icon-wrap">📋</div>
+      <div class="service-name">Operations & Compliance Support</div>
+      <p class="service-desc">Compliance checks, account audits, data validation, and process reviews that keep your business accurate and error-free. Reduced errors by 20% in previous roles.</p>
+      <div class="service-tags">
+        <span class="s-tag">Compliance</span>
+        <span class="s-tag">Data Audits</span>
+        <span class="s-tag">Process Review</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">005</div>
+      <div class="service-icon-wrap">📞</div>
+      <div class="service-name">Client Communication & Support</div>
+      <p class="service-desc">Professional client-facing communication via email, chat, and calls. I handle inquiries, resolve concerns, and keep clients informed — maintaining your reputation at every touchpoint.</p>
+      <div class="service-tags">
+        <span class="s-tag">Email Support</span>
+        <span class="s-tag">Case Mgmt</span>
+        <span class="s-tag">Escalations</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="service-num">006</div>
+      <div class="service-icon-wrap">📊</div>
+      <div class="service-name">Reporting & Documentation</div>
+      <p class="service-desc">Clear, accurate usage reports, data audits, and structured SOPs your team can actually use. I build systems that scale and documentation that doesn't get ignored.</p>
+      <div class="service-tags">
+        <span class="s-tag">SOP Writing</span>
+        <span class="s-tag">Data Reports</span>
+        <span class="s-tag">Dashboards</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results">
+  <div class="section-label">02 — Proven Impact</div>
+  <h2 class="section-title">Results that <em>speak</em></h2>
+  <div class="results-wrap">
+    <div class="metrics-col reveal">
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-num">90%</div>
+          <div class="metric-label">Reduction in manual task time via automation</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num">95%+</div>
+          <div class="metric-label">Data accuracy across all client systems</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num">20%</div>
+          <div class="metric-label">Fewer operational errors through process reviews</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num">10</div>
+          <div class="metric-label">Client accounts managed simultaneously per month</div>
+        </div>
+      </div>
+      <div class="quote-block">
+        <p class="quote-text">Catrina brings a rare combination of speed, precision, and initiative. She automated workflows we had been doing manually for years — and the results were immediate.</p>
+        <div class="quote-attribution">Former Manager · ISS STOXX Market Intelligence</div>
+      </div>
+    </div>
+    <div class="value-col reveal">
+      <div class="value-header">Why clients <em>keep coming back</em></div>
+      <ul class="value-list">
+        <li><span class="vcheck">✓</span> Proactive — I flag issues before they become problems, not after</li>
+        <li><span class="vcheck">✓</span> Remote-ready — 3 years supporting global async teams across time zones</li>
+        <li><span class="vcheck">✓</span> Fast onboarder — I ramp up quickly with minimal hand-holding</li>
+        <li><span class="vcheck">✓</span> Process-minded — I document everything so your team never loses knowledge</li>
+        <li><span class="vcheck">✓</span> AI-augmented — I use Copilot, ChatGPT & Zapier to deliver faster results</li>
+        <li><span class="vcheck">✓</span> Reliable — you won't have to chase me for updates, ever</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <div class="section-label">03 — Background</div>
+  <h2 class="section-title">Where I've <em>worked</em></h2>
+  <div class="exp-grid">
+    <div class="exp-timeline">
+      <div class="exp-year-marker">
+        <div class="exp-year">2025–2026</div>
+        <div class="exp-dot active"></div>
+      </div>
+      <div class="exp-year-marker">
+        <div class="exp-year">2025</div>
+        <div class="exp-dot"></div>
+      </div>
+      <div class="exp-year-marker">
+        <div class="exp-year">2023–2024</div>
+        <div class="exp-dot"></div>
+      </div>
+    </div>
+    <div class="exp-items">
+      <div class="exp-item reveal">
+        <div class="exp-company-row">
+          <span class="exp-company">ISS STOXX – Market Intelligence</span>
+          <span class="exp-period">Jun 2025 – May 2026</span>
+        </div>
+        <div class="exp-title">Client Success Analyst</div>
+        <ul class="exp-bullets">
+          <li>Managed end-to-end onboarding for 5–10 clients monthly — account setup, license creation, and credential delivery within SLA</li>
+          <li>Built Excel VBA macro (with Microsoft Copilot) automating a 9-step workflow — cut task time from 45 min to under 5, saving 8+ hours/week</li>
+          <li>Conducted monthly client usage audits; delivered reports to CSMs to drive re-engagement and upsell opportunities</li>
+          <li>Managed Salesforce cases end-to-end — monitoring, logging resolutions, and updating case status upon closure</li>
+          <li>Built Outlook email management system with auto-filter rules — zero missed client emails across the team</li>
+        </ul>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-company-row">
+          <span class="exp-company">Financial Times</span>
+          <span class="exp-period">Jan 2025 – Jun 2025</span>
+        </div>
+        <div class="exp-title">Operations Support Analyst</div>
+        <ul class="exp-bullets">
+          <li>Processed client onboarding, contract fulfillment, and account validation with 95%+ accuracy</li>
+          <li>Compliance checks and process reviews reduced operational errors by 20%</li>
+          <li>Managed client and internal inquiries on account access, billing, and contract updates</li>
+          <li>Streamlined reporting and documentation workflows for faster turnaround times</li>
+        </ul>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-company-row">
+          <span class="exp-company">London Stock Exchange Group (LSEG)</span>
+          <span class="exp-period">Jul 2023 – Nov 2024</span>
+        </div>
+        <div class="exp-title">Content Analyst</div>
+        <ul class="exp-bullets">
+          <li>Validated financial and client-facing data across multiple platforms with 99.5% accuracy</li>
+          <li>Investigated and resolved data discrepancies — ISIN codes, contact records, account statuses</li>
+          <li>Reduced data discrepancies by 15% through structured quality checks and systematic monitoring</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <div class="section-label">04 — Tech Stack</div>
+  <h2 class="section-title">Tools I <em>work with</em></h2>
+  <div class="tools-layout reveal">
+    <div class="tool-group">
+      <div class="tool-group-name">CRM Platforms</div>
+      <div class="tool-chips">
+        <span class="tool-chip">Salesforce</span>
+        <span class="tool-chip">GoHighLevel</span>
+        <span class="tool-chip">Guardian</span>
+      </div>
+    </div>
+    <div class="tool-group">
+      <div class="tool-group-name">Automation & AI</div>
+      <div class="tool-chips">
+        <span class="tool-chip">Excel VBA</span>
+        <span class="tool-chip">Zapier</span>
+        <span class="tool-chip">Copilot</span>
+        <span class="tool-chip">ChatGPT</span>
+      </div>
+    </div>
+    <div class="tool-group">
+      <div class="tool-group-name">Project Management</div>
+      <div class="tool-chips">
+        <span class="tool-chip">Jira</span>
+        <span class="tool-chip">Trello</span>
+        <span class="tool-chip">Notion</span>
+        
+      </div>
+    </div>
+    <div class="tool-group">
+      <div class="tool-group-name">Google Workspace</div>
+      <div class="tool-chips">
+        <span class="tool-chip">Gmail</span>
+        <span class="tool-chip">Sheets</span>
+        <span class="tool-chip">Docs</span>
+        <span class="tool-chip">Drive</span>
+        <span class="tool-chip">Calendar</span>
+      </div>
+    </div>
+    <div class="tool-group">
+      <div class="tool-group-name">Communication</div>
+      <div class="tool-chips">
+        <span class="tool-chip">Slack</span>
+        <span class="tool-chip">Zoom</span>
+        <span class="tool-chip">MS Teams</span>
+        <span class="tool-chip">Outlook</span>
+      </div>
+    </div>
+    <div class="tool-group">
+      <div class="tool-group-name">Microsoft Office & Design</div>
+      <div class="tool-chips">
+        <span class="tool-chip">Excel (Advanced)</span>
+        <span class="tool-chip">Word</span>
+        <span class="tool-chip">PowerPoint</span>
+        <span class="tool-chip">Canva</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-label">05 — Let's Talk</div>
+  <h2 class="section-title">Ready to <em>work together?</em></h2>
+  <div class="contact-layout">
+    <div class="contact-info reveal">
+      <p>I'm open to freelance projects, part-time contracts, and full-time remote roles. Whether you need a VA for 10 hours a week or a full-time client success partner — let's figure out how I can help.</p>
+      <ul class="contact-details">
+        <li><span class="ci">📧</span> catrina.melchor.work@gmail.com</li>
+        <li><span class="ci">📱</span> +63 927-850-7208</li>
+        <li><span class="ci">📍</span> Taguig City, Philippines</li>
+        <li><span class="ci">🌏</span> Open to global clients — PH · US · AU · UK</li>
+      </ul>
+      <div class="avail-pill"><span class="avail-dot"></span> Available for new projects</div>
+
+      <div class="resume-download-card">
+        <div class="resume-icon">📄</div>
+        <div class="resume-text-wrap">
+          <div class="resume-title">View my resume in PDF</div>
+          <div class="resume-sub">See the full resume in a PDF preview or download it directly.</div>
+        </div>
+        <a class="resume-btn-sm" href="https://drive.google.com/file/d/1pO8UQDcDnIMKxNbm1Ll8zYpVeD0vTjkb/view?usp=sharing" target="_blank" rel="noopener">View PDF</a>
+        <a class="resume-btn-sm" href="https://drive.google.com/uc?export=download&id=1pO8UQDcDnIMKxNbm1Ll8zYpVeD0vTjkb" target="_blank" rel="noopener">Download</a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" action="https://formspree.io/f/xredaenz" method="POST">
+      <div class="form-heading">Send me a message</div>
+      <div class="form-field">
+        <label>Your Name</label>
+        <input name="name" type="text" placeholder="Jane Smith" required>
+      </div>
+      <div class="form-field">
+        <label>Email Address</label>
+        <input name="email" type="email" placeholder="jane@company.com" required>
+      </div>
+      <div class="form-field">
+        <label>What do you need help with?</label>
+        <select name="service">
+          <option value="">Select a service...</option>
+          <option>Virtual Assistant (General)</option>
+          <option>Client Onboarding & Account Management</option>
+          <option>CRM Setup & Management</option>
+          <option>Workflow Automation</option>
+          <option>Operations & Admin Support</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label>Message</label>
+        <textarea name="message" placeholder="Tell me about your project, hours needed, and timeline..." required></textarea>
+      </div>
+      <button class="btn-send" type="submit" id="submit-btn">Send Message →</button>
+    </form>
+  </div>
+</section>
+
+<!-- PDF Viewer Overlay -->
+<div class="pdf-overlay" id="pdfOverlay">
+  <div class="pdf-modal" role="dialog" aria-modal="true">
+    <div class="pdf-header">
+      <div class="pdf-title">Preview</div>
+      <div>
+        <button class="pdf-close" id="pdfClose">Close ✕</button>
+      </div>
+    </div>
+    <iframe class="pdf-iframe" id="pdfFrame" src="" title="PDF preview"></iframe>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-name">Catrina <span>Melchor</span></div>
+  <p>Virtual Assistant & Client Success Specialist · Taguig City, Philippines</p>
+  <p>© 2026 · Built for results</p>
+</footer>
+
+<script>
+// ── SCROLL PROGRESS BAR ──
+const progressBar = document.getElementById('scroll-progress');
+window.addEventListener('scroll', () => {
+  const scrollTop = document.documentElement.scrollTop;
+  const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  progressBar.style.width = (scrollTop / docHeight * 100) + '%';
+}, { passive: true });
+
+// ── CUSTOM CURSOR ──
+const dot = document.getElementById('cursorDot');
+const ring = document.getElementById('cursorRing');
+let mx = -100, my = -100, rx = -100, ry = -100;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+(function animCursor() {
+  rx += (mx - rx) * 0.14;
+  ry += (my - ry) * 0.14;
+  dot.style.left = mx + 'px'; dot.style.top = my + 'px';
+  ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+  requestAnimationFrame(animCursor);
+})();
+
+// ── ANIMATED NUMBER COUNTERS ──
+function animateCount(el, target, suffix='') {
+  let start = 0;
+  const isFloat = target % 1 !== 0;
+  const step = target / 60;
+  const timer = setInterval(() => {
+    start += step;
+    if (start >= target) { start = target; clearInterval(timer); }
+    el.textContent = (isFloat ? start.toFixed(1) : Math.floor(start)) + suffix;
+  }, 16);
+}
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const el = entry.target;
+      const raw = el.dataset.count;
+      const suffix = el.dataset.suffix || '';
+      animateCount(el, parseFloat(raw), suffix);
+      counterObserver.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+
+// ── SCROLL REVEAL ──
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((el, i) => {
+    if (el.isIntersecting) setTimeout(() => el.target.classList.add('visible'), i * 80);
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ── CARD STAGGER ──
+const serviceObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const cards = entry.target.querySelectorAll('.service-card, .metric-card, .tool-group, .exp-item, .how-step');
+      cards.forEach((card, i) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = `opacity 0.5s ${i * 0.08}s ease, transform 0.5s ${i * 0.08}s ease`;
+        setTimeout(() => { card.style.opacity = '1'; card.style.transform = 'translateY(0)'; }, i * 80);
+      });
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.services-grid, .metrics-grid, .tools-layout, .exp-items, .how-grid').forEach(el => serviceObserver.observe(el));
+
+// ── PORTFOLIO CARD STAGGER ──
+const portfolioObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const cards = entry.target.querySelectorAll('.portfolio-card');
+      cards.forEach((card, i) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(28px)';
+        card.style.transition = `opacity 0.6s ${i * 0.12}s ease, transform 0.6s ${i * 0.12}s cubic-bezier(.22,.68,0,1.2)`;
+        setTimeout(() => { card.style.opacity = '1'; card.style.transform = 'translateY(0)'; }, i * 120);
+      });
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.portfolio-grid').forEach(el => portfolioObserver.observe(el));
+
+// ── FORM SUBMIT ──
+const contactForm = document.querySelector('.contact-form');
+const submitBtn = document.getElementById('submit-btn');
+if (contactForm) {
+  contactForm.addEventListener('submit', function() {
+    submitBtn.textContent = 'Sending...';
+    submitBtn.disabled = true;
+    setTimeout(() => {
+      submitBtn.textContent = 'Message Sent! ✓';
+      submitBtn.style.background = '#4ECDC4';
+      submitBtn.style.color = '#060608';
+    }, 1000);
+  });
+}
+window.addEventListener('pageshow', (event) => {
+  const navEntries = performance.getEntriesByType && performance.getEntriesByType('navigation');
+  const navType = navEntries && navEntries.length ? navEntries[0].type : null;
+  if (contactForm && (event.persisted || navType === 'back_forward')) {
+    contactForm.reset();
+    if (submitBtn) { submitBtn.textContent = 'Send Message →'; submitBtn.disabled = false; submitBtn.style.background = ''; submitBtn.style.color = ''; }
+  }
+});
+
+// ── PDF VIEWER ──
+(function(){
+  const overlay = document.getElementById('pdfOverlay');
+  const iframe = document.getElementById('pdfFrame');
+  const closeBtn = document.getElementById('pdfClose');
+  const titleEl = document.querySelector('.pdf-title');
+  document.querySelectorAll('.btn-view[data-action="view"]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const pdf = btn.dataset.pdf;
+      const title = btn.dataset.title || 'Preview';
+      if (!pdf) return;
+      iframe.src = pdf;
+      if (titleEl) titleEl.textContent = title;
+      overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  // Also allow clicking the card thumbnail
+  document.querySelectorAll('.portfolio-card .pdf-thumb').forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      const btn = thumb.closest('.portfolio-card').querySelector('.btn-view[data-action="view"]');
+      if (btn) btn.click();
+    });
+  });
+  function closePdf(){ overlay.classList.remove('active'); iframe.src = ''; if (titleEl) titleEl.textContent = 'Preview'; document.body.style.overflow = ''; }
+  closeBtn.addEventListener('click', closePdf);
+  overlay.addEventListener('click', (e) => { if (e.target === overlay) closePdf(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closePdf(); });
+})();
+</script>
+
+<!-- ── GET TO KNOW ME CHAT WIDGET ── -->
+<style>
+  #chat-button {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    background: linear-gradient(135deg, #f4a261, #f472b6);
+    color: #0d0d0f;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    box-shadow: 0 8px 32px rgba(244,162,97,0.35), 0 0 0 1px rgba(244,162,97,0.2);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    z-index: 1001;
+  }
+  #chat-button:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 16px 48px rgba(244,162,97,0.45), 0 0 0 1px rgba(244,162,97,0.3);
+  }
+  #chat-box {
+    position: fixed;
+    right: 24px;
+    bottom: 84px;
+    width: 380px;
+    max-height: 540px;
+    background: linear-gradient(160deg, #16161e, #111118);
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 18px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(244,162,97,0.08);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: 'Syne', sans-serif;
+    z-index: 1001;
+    animation: chatSlideIn 0.28s cubic-bezier(0.22,1,0.36,1) both;
+  }
+  @keyframes chatSlideIn {
+    from { opacity: 0; transform: translateY(16px) scale(0.97); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .chat-header {
+    background: linear-gradient(135deg, rgba(244,162,97,0.12), rgba(244,114,182,0.08));
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .chat-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .online-dot {
+    width: 9px;
+    height: 9px;
+    background: #4ade80;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px rgba(74,222,128,0.2);
+    animation: pulseGreen 2s infinite;
+    flex-shrink: 0;
+  }
+  @keyframes pulseGreen {
+    0%,100%{ box-shadow: 0 0 0 2px rgba(74,222,128,0.2); }
+    50%{ box-shadow: 0 0 0 5px rgba(74,222,128,0.05); }
+  }
+  .chat-header-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #f0eee8;
+  }
+  .chat-header-sub {
+    font-size: 10px;
+    color: rgba(244,162,97,0.8);
+    letter-spacing: 0.5px;
+  }
+  #chat-close-btn {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #7a7670;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    flex-shrink: 0;
+  }
+  #chat-close-btn:hover {
+    background: rgba(255,255,255,0.12);
+    color: #f0eee8;
+    border-color: rgba(255,255,255,0.18);
+  }
+  .chat-content {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(244,162,97,0.2) transparent;
+  }
+  .chat-content::-webkit-scrollbar { width: 4px; }
+  .chat-content::-webkit-scrollbar-track { background: transparent; }
+  .chat-content::-webkit-scrollbar-thumb { background: rgba(244,162,97,0.2); border-radius: 2px; }
+
+  .chat-message {
+    padding: 10px 14px;
+    border-radius: 10px;
+    max-width: 88%;
+    line-height: 1.5;
+    font-size: 13px;
+  }
+  .chat-question {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    cursor: pointer;
+    color: #c8c4bc;
+    align-self: flex-start;
+    transition: all 0.18s;
+  }
+  .chat-question:hover {
+    background: rgba(244,162,97,0.10);
+    border-color: rgba(244,162,97,0.22);
+    color: #f0eee8;
+    transform: translateX(3px);
+  }
+  .chat-question.disabled {
+    background: rgba(255,255,255,0.03);
+    border-color: rgba(255,255,255,0.04);
+    color: #4a4642;
+    cursor: not-allowed;
+    transform: none;
+  }
+  .chat-answer {
+    background: linear-gradient(135deg, rgba(244,162,97,0.13), rgba(244,114,182,0.08));
+    border: 1px solid rgba(244,162,97,0.18);
+    color: #f0eee8;
+    align-self: flex-end;
+    font-style: italic;
+  }
+  .typing {
+    font-size: 12px;
+    color: rgba(244,162,97,0.6);
+    padding: 6px 12px;
+    letter-spacing: 0.5px;
+  }
+  .typing::after {
+    content: '...';
+    animation: dots 1.2s steps(3, end) infinite;
+  }
+  @keyframes dots {
+    0%,20%{ content: '.'; }
+    40%{ content: '..'; }
+    60%,100%{ content: '...'; }
+  }
+</style>
+
+<button id="chat-button">✦ Get to know me</button>
+
+<div id="chat-box">
+  <div class="chat-header">
+    <div class="chat-header-left">
+      <span class="online-dot"></span>
+      <div>
+        <div class="chat-header-title">Catrina Melchor</div>
+        <div class="chat-header-sub">Ask me anything ↓</div>
+      </div>
+    </div>
+    <button id="chat-close-btn" aria-label="Close chat">✕</button>
+  </div>
+  <div class="chat-content" id="chat-content">
+    <div class="chat-message chat-question" onclick="showAnswer(this,'careerPath')">Career path — LSEG to FT to ISS STOXX</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'shift')">Why shift from data analysis to client success?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'longest')">Longest role and what kept you there?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'workload')">How did you reduce workload by 90%?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'automation')">How do you use VBA/Zapier automation?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'clientIssue')">Example of client issue solved quickly?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'timezone')">How do you manage across time zones?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'tools')">Tools you rely on for remote work?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'support')">How do you support clients remotely?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'challenge')">Unexpected challenge — how did you handle it?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'unhappy')">How do you respond to unhappy clients?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'motivated')">Are you motivated by challenges?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'motivation')">What motivates you professionally?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'stability')">Stability vs short-term high pay?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'future')">Where do you see yourself in 2–3 years?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'feedback')">How do you like to receive feedback?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'accomplishment')">One accomplishment you're most proud of?</div>
+    <div class="chat-message chat-question" onclick="showAnswer(this,'hire')">Why should we hire you?</div>
+  </div>
+</div>
+
+<script>
+  var chatBtn = document.getElementById('chat-button');
+  var chatBox = document.getElementById('chat-box');
+  var chatCloseBtn = document.getElementById('chat-close-btn');
+
+  chatBtn.addEventListener('click', function() {
+    chatBox.style.display = (chatBox.style.display === "none" || chatBox.style.display === "") ? "flex" : "none";
+  });
+  chatCloseBtn.addEventListener('click', function() {
+    chatBox.style.display = "none";
+  });
+
+  function showAnswer(element, type) {
+    var chat = document.getElementById('chat-content');
+    var answerText = "";
+    switch(type) {
+      case "careerPath":     answerText = "I started at LSEG as a Content Analyst, validating financial data and compliance. Then moved to Financial Times as Operations Support Analyst, handling onboarding and compliance. Most recently at ISS STOXX as Client Success Analyst, managing onboarding and automating workflows."; break;
+      case "shift":          answerText = "I enjoyed data work, but I'm more motivated when directly helping clients. Client success let me combine detail-oriented skills with communication and problem-solving."; break;
+      case "longest":        answerText = "My longest role was at LSEG — 1.5 years. I stayed because the work was dynamic. Every day brought different cases, which pushed me to grow in adaptability."; break;
+      case "workload":       answerText = "I built Excel VBA macros to automate repetitive tasks. What used to take 45 minutes was done in under 5 — saving time and reducing errors by 90%."; break;
+      case "automation":     answerText = "I identify repetitive steps, then design macros or Zapier flows to handle them automatically. This frees up time for higher-value work and ensures consistency."; break;
+      case "clientIssue":    answerText = "A client had account setup delays. I coordinated with internal teams, fixed data errors, and automated part of the process — the account was activated the same day."; break;
+      case "timezone":       answerText = "I adjust my schedule when needed and use clear documentation so teams can follow updates anytime. Slack and Zoom keep communication smooth across time zones."; break;
+      case "tools":          answerText = "Trello, Notion, and Google Calendar for task tracking. Salesforce and GHL for CRM. I adapt quickly to any stack a client uses."; break;
+      case "support":        answerText = "I'm proactive with updates, quick to respond, and make sure clients know I'm reachable — email, chat, or calls. Availability builds trust."; break;
+      case "challenge":      answerText = "At ISS STOXX, a client's onboarding data had multiple errors. I stayed calm, reviewed the records, corrected the issues, and automated checks to prevent recurrence."; break;
+      case "unhappy":        answerText = "I listen first, then reassure and act quickly. Clear communication and fast resolution usually turn the situation around completely."; break;
+      case "motivated":      answerText = "Yes — challenges push me to learn. When I needed VBA macros, I taught myself and ended up saving my team hours of manual work per week."; break;
+      case "motivation":     answerText = "Achieving results and solving real problems. I also value stability and growth opportunities — they keep me focused long-term."; break;
+      case "stability":      answerText = "I prefer stability. It allows me to focus on performance and genuine growth. Short-term gains don't compare to long-term impact."; break;
+      case "future":         answerText = "I see myself in a leadership role, mentoring others and continuing to improve client success processes through automation and systems thinking."; break;
+      case "feedback":       answerText = "I appreciate both, but constructive feedback drives me most. Clear guidance on how to improve is more valuable than praise alone."; break;
+      case "accomplishment": answerText = "Automating workflows at ISS STOXX — cutting task time from 45 minutes to under 5. It had a real, measurable impact on efficiency and client satisfaction."; break;
+      case "hire":           answerText = "I'm proactive, detail-oriented, and experienced with global clients. I deliver measurable results, adapt fast to new tools, and work independently without micromanagement."; break;
+    }
+    element.classList.add("disabled");
+    element.onclick = null;
+    var qDiv = document.createElement("div");
+    qDiv.className = "chat-message chat-question disabled";
+    qDiv.textContent = element.textContent;
+    chat.appendChild(qDiv);
+    var typingDiv = document.createElement("div");
+    typingDiv.className = "typing";
+    typingDiv.textContent = "Catrina is typing";
+    chat.appendChild(typingDiv);
+    chat.scrollTop = chat.scrollHeight;
+    setTimeout(function() {
+      chat.removeChild(typingDiv);
+      var ansDiv = document.createElement("div");
+      ansDiv.className = "chat-message chat-answer";
+      ansDiv.textContent = answerText;
+      chat.appendChild(ansDiv);
+      chat.scrollTop = chat.scrollHeight;
+    }, 1200);
+  }
+</script>
+</body>
+</html>
